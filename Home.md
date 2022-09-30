@@ -1,0 +1,15 @@
+Welcome to the ECE-597SD wiki!
+
+Team Members:
+Marloon Paula Gonzalez, Jessica Peters, Buzhuo Chen, Gilberto E. Benitez
+
+Team Roles:
+
+Marloon Paula Gonzalez: Research and Writing
+
+Jessica Peters: Software and algorithm design
+
+Buzhuo Chen: Software and networking
+
+Gilberto E. Benitez: Hardware design/setup and Research
+
